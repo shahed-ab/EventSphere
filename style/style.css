@@ -1,0 +1,168 @@
+:root {
+    --ink: #182230;
+    --accent: #0b6e69;
+    --soft: #e8f3f1;
+    --line: #c9d6d8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    color: var(--ink);
+    line-height: 1.5;
+}
+
+a {
+    color: var(--accent);
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 5%;
+    border-bottom: 1px solid var(--line);
+}
+
+nav {
+    display: flex;
+    gap: 1.25rem;
+}
+
+.logo {
+    font-weight: 800;
+    text-decoration: none;
+}
+
+main {
+    max-width: 1000px;
+    min-height: 75vh;
+    margin: auto;
+    padding: 1.5rem;
+}
+
+.hero {
+    background: var(--soft);
+    padding: 3rem 2rem;
+    border-radius: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    line-height: 1.1;
+    margin: 0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr));
+    gap: 1rem;
+}
+
+.card {
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--accent);
+    padding: 1rem;
+}
+
+.date {
+    font-weight: 700;
+    margin: 0;
+}
+
+.empty {
+    grid-column: 1 / -1;
+    padding: 2rem;
+    background: var(--soft);
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: end;
+}
+
+.filters label {
+    flex: 1 1 160px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+}
+
+input,
+select,
+button,
+.button {
+    font: inherit;
+    padding: .6rem .8rem;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+}
+
+label input,
+label select {
+    display: block;
+    width: 100%;
+}
+
+button,
+.button {
+    display: inline-block;
+    background: var(--accent);
+    color: white;
+    border: 0;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+dl {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: .5rem 1.5rem;
+}
+
+dt {
+    font-weight: 700;
+}
+
+dd {
+    margin: 0;
+}
+
+form {
+    max-width: 420px;
+    display: grid;
+    gap: .75rem;
+}
+
+small,
+.failure {
+    color: #b42318;
+}
+
+.success {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+[aria-invalid="true"] {
+    border-color: #b42318;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    border-top: 1px solid var(--line);
+}
